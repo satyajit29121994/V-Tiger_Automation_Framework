@@ -1,0 +1,52 @@
+TEST CASES FOR VTIGER APPLICATION
+______________________________________________________________
+
+TC_VT_001==> Verify user is able to click on contacts
+--------------------------------------------------------------------------------------
+		-open browser and entwr url
+		-Enter valid credentioals 
+		-Click on contacts link
+Expected result= Contact page should be displayed
+
+
+TC_VT_002==>Verify user is able to click on contacts
+------------------------------------------------------------------------------------------------
+		-open browser and entwr url
+		-Enter valid credentioals 
+		-Click on contacts link
+		-Click on create contact button(+)
+		-Enter last name
+		-Click on save button 
+Expected reult= Contact should be crested with last name	
+
+
+TC_VT_011==>Verify user is able to click on organisation
+------------------------------------------------------------------------------------------------
+		-open browser and entwr url
+		-Enter valid credentioals 
+		-Click on organisation link
+Expected reult= Organisation should be crested with last name
+
+
+TC_VT_012==>Verify user is able to create organisation with mandatory fields
+------------------------------------------------------------------------------------------------
+		-open browser and entwr url
+		-Enter valid credentioals 
+		-Click on organisation link
+		-Click on create organisation icon(+) 
+		-Enter organisation name
+		-Click on save button 
+Expected reult= Organisations  should be created with organisation name	
+
+	
+
+TC_VT_012==>Verify user is able to create contact by adding organisation fields
+------------------------------------------------------------------------------------------------
+		-open browser and entwr url
+		-Enter valid credentioals 
+		-Click on organisation link
+		-Click on create organisation icon(+) 
+		-Enter last name
+		-Click on (+)icon of adding organisation and select any organisation
+		-Click on save button 
+Expected reult= Contact  should be created with organisation name		
